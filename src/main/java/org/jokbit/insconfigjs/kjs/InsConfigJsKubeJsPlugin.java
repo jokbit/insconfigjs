@@ -1,4 +1,4 @@
-package org.jokbit.insconfigjs.compat.kjs;
+package org.jokbit.insconfigjs.kjs;
 
 
 import com.mojang.logging.LogUtils;

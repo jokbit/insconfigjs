@@ -1,4 +1,4 @@
-package org.jokbit.insconfigjs.compat.kjs;
+package org.jokbit.insconfigjs.kjs;
 
 import com.mojang.logging.LogUtils;
 import org.jokbit.insconfigjs.insconfig.InsConfigHelper;
@@ -8,8 +8,7 @@ public class InsConfigJsBindings {
 
     private static final Logger LOGGER = LogUtils.getLogger();
 
-    public void insconfig(String group) {
-        LOGGER.info("jokbit======insconfig {}===========", group);
-        InsConfigHelper.insconfig(group);
+    public void insconfig(String mirror) {
+        InsConfigHelper.insconfig(mirror);
     }
 }

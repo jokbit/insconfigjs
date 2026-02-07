@@ -1,1 +1,1 @@
-org.jokbit.insconfigjs.compat.kjs.InsConfigJsKubeJsPlugin
+org.jokbit.insconfigjs.kjs.InsConfigJsKubeJsPlugin
